@@ -1,0 +1,28 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+module_id: hotel-digital-lock
+project_id: karen-smart-lock
+title: Hotel digital lock board
+description: >
+  Hotel digital lock electronics under body and power constraints (4× AA,
+  battery lifetime targets): network and RFID; schematic and simulation;
+  PCB with RFID antenna and matching network; firmware and field testing;
+  designed for mass production. Separate product from SmartDoor.
+images:
+  - file: cover.png
+    caption: Cover image — hotel digital lock board
+    role: cover
+  - file: assembled-overview.jpg
+    caption: Assembled hotel digital lock board — overview
+    role: product
+  - file: assembled-closeup.jpg
+    caption: Assembled hotel digital lock board — close-up
+    role: product
+  - file: matching-network.jpg
+    caption: RFID matching network on hotel lock board
+    role: rf
+  - file: rfid-antenna-back.jpg
+    caption: Board back side with RFID antenna
+    role: rf
+  - file: schematic-excerpt.jpg
+    caption: Schematic excerpt
+    role: schematic

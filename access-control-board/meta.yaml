@@ -1,0 +1,25 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+module_id: access-control-board
+project_id: karen-smart-lock
+title: Access Control electronic board
+description: >
+  Access Control board designed for a constrained enclosure: network, card,
+  and fingerprint interfaces; touch panel with per-channel color; lock/shutter
+  control; schematic and PCB; custom RFID antenna and matching network;
+  firmware and field testing; mass-production design.
+images:
+  - file: cover.png
+    caption: Cover image — Access Control electronic board
+    role: cover
+  - file: assembled-product.jpg
+    caption: Assembled Access Control product
+    role: product
+  - file: pcb-top-layer.jpg
+    caption: Top-layer PCB view
+    role: hardware
+  - file: two-layer-board-design.jpg
+    caption: Two-layer electronic board design
+    role: hardware
+  - file: rfid-antenna-matching.png
+    caption: RFID antenna and matching network design
+    role: rf

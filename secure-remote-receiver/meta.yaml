@@ -1,0 +1,22 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+module_id: secure-remote-receiver
+project_id: karen-smart-lock
+title: Secure digital remote sender and receiver
+description: >
+  Compact remote (sender) and receiver product family for digital door locks:
+  consolidated many lock-specific remote/receiver variants into one design,
+  with secure digital TX/RX and multi-lock UART/GPIO adapters. Altium PCBs
+  for ESP32-S2 sender, ESP32-C2 (ESP8684) receiver, and two-channel extender.
+images:
+  - file: cover.png
+    caption: Cover image — digital remote and receiver design
+    role: cover
+  - file: board-v1.jpg
+    caption: Remote and receiver PCB (v1)
+    role: hardware
+  - file: remote-and-receiver.jpg
+    caption: Assembled remote (sender) and receiver hardware
+    role: product
+  - file: receivers-v2.jpg
+    caption: Receiver boards (v2)
+    role: hardware

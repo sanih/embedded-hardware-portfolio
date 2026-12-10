@@ -1,0 +1,19 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+module_id: encoder
+project_id: karen-smart-lock
+title: Hotel encoder / modem
+description: >
+  Hotel RFID card encoder/modem: ESP32-S2-SOLO, custom RFID antenna (MFRC522
+  read/write), dual fingerprint sensor support, buzzer, dual WS2812 RGB LEDs,
+  FE1.1S USB hub with integrated USB–serial. Evolved from separate power/USB/
+  Ethernet (and battery) connectors to a single USB-C for network and encoding.
+images:
+  - file: cover.jpg
+    caption: Cover — hotel encoder v2.6 (USB-C) vs earlier v2.0.0 (battery / DC jack)
+    role: cover
+  - file: encoder-v26-vs-v200.jpg
+    caption: Encoder v2.6 (integrated RFID antenna, USB-C) and v2.0.0 (18650 / barrel jack)
+    role: product
+  - file: rfid-antenna-boards.jpg
+    caption: Custom RFID antenna PCB variants (red and black solder mask)
+    role: rf
