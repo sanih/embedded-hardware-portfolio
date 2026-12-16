@@ -12,5 +12,6 @@ Each folder has photos and a short technical summary.
 | Access Control board | [access-control-board](./access-control-board/) |
 | Secure digital remote sender / receiver | [secure-remote-receiver](./secure-remote-receiver/) |
 | Hotel floor mesh node | [hotel-mesh](./hotel-mesh/) |
+| AZSense pneumatic driver (microfluidics) | [azsense-pneumatic](./azsense-pneumatic/) |
 
 _Naeem Aleahmadi — embedded hardware & firmware._

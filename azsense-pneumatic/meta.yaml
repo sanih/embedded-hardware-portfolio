@@ -1,0 +1,13 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+project_id: azsense-pneumatic
+title: AZSense pneumatic driver — microfluidic cartridge control
+description: >
+  Pneumatic controller PCB (7Sense Pneumatic Driver) for precision fluid control
+  in microfluidic medical cartridges: 2 DC air pumps, 12 solenoid air valves,
+  4 pressure sensors; Altium design, Proteus simulation, AVR/CodeVision firmware
+  with PWM+PID pump control; Python USB/UART/I2C host dashboard.
+images:
+  - file: cover.jpg
+    caption: Cover — 7Sense pneumatic driver PCB with pumps, valves, and pressure sensors on microfluidic test fixture
+    role: cover
+    module_id: pcb-hardware
