@@ -1,0 +1,17 @@
+# Media metadata — English only. Used when generating CVs that include pictures.
+module_id: pcb-hardware
+project_id: shadow-gps
+title: ShadowG GPS / cellular tracker
+description: >
+  Altium PCB for Shadow Tracker: ESP8684 (ESP32-C2) host, Quectel EC200U-EU LTE/GNSS
+  modem, SIM, GNSS and GSM antenna ports, battery subsystem; assembled Shadow v0.0.2.
+images:
+  - file: cover.jpg
+    caption: Cover — Shadow v0.0.2 assembled PCB (EC200U-EU, SIM, antennas)
+    role: cover
+  - file: pcb-top.jpg
+    caption: Top — Quectel EC200U-EU, SIM holder, GNSS/GSM RF ports
+    role: product
+  - file: pcb-back.jpg
+    caption: Bottom — PWR_KEY, RESET_IN, module interconnect
+    role: product

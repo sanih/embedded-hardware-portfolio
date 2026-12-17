@@ -13,5 +13,6 @@ Each folder has photos and a short technical summary.
 | Secure digital remote sender / receiver | [secure-remote-receiver](./secure-remote-receiver/) |
 | Hotel floor mesh node | [hotel-mesh](./hotel-mesh/) |
 | AZSense pneumatic driver (microfluidics) | [azsense-pneumatic](./azsense-pneumatic/) |
+| ShadowG GPS / cellular tracker | [shadow-tracker](./shadow-tracker/) |
 
 _Naeem Aleahmadi — embedded hardware & firmware._
